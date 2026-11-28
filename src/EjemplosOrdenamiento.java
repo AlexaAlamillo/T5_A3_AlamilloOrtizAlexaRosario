@@ -305,8 +305,7 @@ class EjemplosOrdenamiento {
             1000000
         };
 
-        PruebaAlgoritmoOrdenamientoExterno algoritmo =
-                new PruebaAlgoritmoOrdenamientoExterno();
+        PruebaAlgoritmoOrdenamientoExterno algoritmo =new PruebaAlgoritmoOrdenamientoExterno();
 
 
         System.out.printf("%-12s %-20s %-15s %-15s %-15s%n",
@@ -336,7 +335,8 @@ class EjemplosOrdenamiento {
             long inicio = System.nanoTime();
 
             ResultadoOrdenamiento resultadoIntercalacion = algoritmo.intercalar(izquierda, derecha);
-
+            
+          
             long fin = System.nanoTime();
 
             resultadoIntercalacion.setTiempoMs( (fin - inicio) / 1000000.0);
@@ -361,10 +361,7 @@ class EjemplosOrdenamiento {
             mostrarResultado(tamano, "Mezcla directa",
                     resultadoMezclaDirecta);
 
-            // =================================
-            // 3. MEZCLA NATURAL
-            // =================================
-
+           
             int[] copiaMezclaNatural =
                     Arrays.copyOf(original, original.length);
 
